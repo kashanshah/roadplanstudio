@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans, Fraunces, Noto_Sans_JP } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { AppProviders } from "@/components/providers/app-providers";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/constants";
@@ -140,6 +141,7 @@ export default function RootLayout({
         <ThemeProvider>
           <AppProviders>{children}</AppProviders>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
